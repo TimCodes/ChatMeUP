@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Google Brand Colors */
+  --google-blue: hsl(214, 85%, 51%);
+  --google-green: hsl(142, 57%, 49%);
+  --google-red: hsl(4, 82%, 57%);
+  --google-yellow: hsl(45, 96%, 56%);
+  
+  /* Neutral Colors */
+  --neutral-dark: hsl(210, 6%, 13%);
+  --neutral-medium: hsl(210, 7%, 37%);
+  --neutral-light: hsl(210, 20%, 98%);
+  
+  /* System Colors */
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(210, 25%, 7.8431%);
+  --card: hsl(180, 6.6667%, 97.0588%);
+  --card-foreground: hsl(210, 25%, 7.8431%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(210, 25%, 7.8431%);
+  --primary: hsl(214, 85%, 51%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(210, 25%, 7.8431%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(240, 1.9608%, 90%);
+  --muted-foreground: hsl(210, 25%, 7.8431%);
+  --accent: hsl(211.5789, 51.3514%, 92.7451%);
+  --accent-foreground: hsl(214, 85%, 51%);
+  --destructive: hsl(4, 82%, 57%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(201.4286, 30.4348%, 90.9804%);
+  --input: hsl(200, 23.0769%, 97.4510%);
+  --ring: hsl(214, 85%, 51%);
+  
+  /* Chart Colors */
+  --chart-1: hsl(214, 85%, 51%);
+  --chart-2: hsl(142, 57%, 49%);
+  --chart-3: hsl(45, 96%, 56%);
+  --chart-4: hsl(147.1429, 78.5047%, 41.9608%);
+  --chart-5: hsl(341.4894, 75.2000%, 50.9804%);
+  
+  /* Sidebar */
+  --sidebar: hsl(180, 6.6667%, 97.0588%);
+  --sidebar-foreground: hsl(210, 25%, 7.8431%);
+  --sidebar-primary: hsl(214, 85%, 51%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(211.5789, 51.3514%, 92.7451%);
+  --sidebar-accent-foreground: hsl(214, 85%, 51%);
+  --sidebar-border: hsl(205.0000, 25.0000%, 90.5882%);
+  --sidebar-ring: hsl(214, 85%, 51%);
+  
+  /* Typography */
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: 'Fira Code', monospace;
+  
+  /* Spacing and radius */
+  --radius: 0.5rem;
+  
+  /* Shadows */
+  --shadow-2xs: 0px 1px 2px 0px hsl(0, 0%, 0%, 0.05);
+  --shadow-xs: 0px 1px 3px 0px hsl(0, 0%, 0%, 0.1), 0px 1px 2px -1px hsl(0, 0%, 0%, 0.1);
+  --shadow-sm: 0px 1px 3px 0px hsl(0, 0%, 0%, 0.1), 0px 1px 2px -1px hsl(0, 0%, 0%, 0.1);
+  --shadow: 0px 1px 3px 0px hsl(0, 0%, 0%, 0.1), 0px 1px 2px -1px hsl(0, 0%, 0%, 0.1);
+  --shadow-md: 0px 4px 6px -1px hsl(0, 0%, 0%, 0.1), 0px 2px 4px -2px hsl(0, 0%, 0%, 0.1);
+  --shadow-lg: 0px 10px 15px -3px hsl(0, 0%, 0%, 0.1), 0px 4px 6px -4px hsl(0, 0%, 0%, 0.1);
+  --shadow-xl: 0px 20px 25px -5px hsl(0, 0%, 0%, 0.1), 0px 8px 10px -6px hsl(0, 0%, 0%, 0.1);
+  --shadow-2xl: 0px 25px 50px -12px hsl(0, 0%, 0%, 0.25);
+}
+
+.dark {
+  --background: hsl(210, 6%, 13%);
+  --foreground: hsl(200, 6.6667%, 91.1765%);
+  --card: hsl(228, 9.8039%, 10%);
+  --card-foreground: hsl(0, 0%, 85.0980%);
+  --popover: hsl(210, 6%, 13%);
+  --popover-foreground: hsl(200, 6.6667%, 91.1765%);
+  --primary: hsl(214, 87%, 53%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(195.0000, 15.3846%, 94.9020%);
+  --secondary-foreground: hsl(210, 25%, 7.8431%);
+  --muted: hsl(0, 0%, 9.4118%);
+  --muted-foreground: hsl(210, 3.3898%, 46.2745%);
+  --accent: hsl(210, 40%, 8%);
+  --accent-foreground: hsl(214, 87%, 53%);
+  --destructive: hsl(4, 82%, 57%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(210, 5.2632%, 14.9020%);
+  --input: hsl(207.6923, 27.6596%, 18.4314%);
+  --ring: hsl(214, 85%, 51%);
+  
+  --sidebar: hsl(228, 9.8039%, 10%);
+  --sidebar-foreground: hsl(0, 0%, 85.0980%);
+  --sidebar-primary: hsl(214, 85%, 51%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(210, 40%, 8%);
+  --sidebar-accent-foreground: hsl(214, 87%, 53%);
+  --sidebar-border: hsl(205.7143, 15.7895%, 26.0784%);
+  --sidebar-ring: hsl(214, 85%, 51%);
+}
+
+/* Utility classes for Google brand colors */
+.text-google-blue { color: var(--google-blue); }
+.text-google-green { color: var(--google-green); }
+.text-google-red { color: var(--google-red); }
+.text-google-yellow { color: var(--google-yellow); }
+.text-neutral-dark { color: var(--neutral-dark); }
+.text-neutral-medium { color: var(--neutral-medium); }
+.text-neutral-light { color: var(--neutral-light); }
+
+.bg-google-blue { background-color: var(--google-blue); }
+.bg-google-green { background-color: var(--google-green); }
+.bg-google-red { background-color: var(--google-red); }
+.bg-google-yellow { background-color: var(--google-yellow); }
+.bg-neutral-dark { background-color: var(--neutral-dark); }
+.bg-neutral-medium { background-color: var(--neutral-medium); }
+.bg-neutral-light { background-color: var(--neutral-light); }
+
+.border-google-blue { border-color: var(--google-blue); }
+.border-google-green { border-color: var(--google-green); }
+.border-google-red { border-color: var(--google-red); }
+.border-google-yellow { border-color: var(--google-yellow); }
+
+.hover\:bg-blue-600:hover { background-color: hsl(214, 75%, 47%); }
+.hover\:border-google-blue:hover { border-color: var(--google-blue); }
+.hover\:text-google-blue:hover { color: var(--google-blue); }
+
+/* Custom animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { 
+    transform: translateY(10px); 
+    opacity: 0; 
+  }
+  to { 
+    transform: translateY(0); 
+    opacity: 1; 
+  }
+}
+
+@keyframes pulseSubtle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.animate-fade-in { animation: fadeIn 0.3s ease-in-out; }
+.animate-slide-up { animation: slideUp 0.3s ease-out; }
+.animate-pulse-subtle { animation: pulseSubtle 2s infinite; }
+
+/* Artifact container hover effects */
+.artifact-container {
+  transition: all 0.3s ease;
+}
+
+.artifact-container:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+  }
+}
