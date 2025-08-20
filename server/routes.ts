@@ -44,8 +44,15 @@ const upload = multer({
 });
 
 export async function registerRoutes(app: Express): Promise<Server> {
-  // Hardcoded user for demo (in production, use proper authentication)
-  const defaultUserId = "demo-user";
+  // Ensure demo user exists (in production, use proper authentication)
+  let demoUser = await storage.getUserByUsername("demo");
+  if (!demoUser) {
+    demoUser = await storage.createUser({
+      username: "demo",
+      password: "demo"
+    });
+  }
+  const defaultUserId = demoUser.id;
 
   // Conversations
   app.get("/api/conversations", async (req, res) => {
