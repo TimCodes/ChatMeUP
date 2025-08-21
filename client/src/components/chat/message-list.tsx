@@ -140,16 +140,20 @@ export default function MessageList({
           >
             {message.role === 'user' ? (
               <div className="max-w-2xl bg-google-blue text-white px-4 py-3 rounded-2xl rounded-br-md">
-                <ReactMarkdown className="prose prose-sm prose-invert">
-                  {message.content}
-                </ReactMarkdown>
+                <div className="prose prose-sm prose-invert">
+                  <ReactMarkdown>
+                    {message.content}
+                  </ReactMarkdown>
+                </div>
               </div>
             ) : (
               <div className="max-w-4xl w-full">
                 <div className="bg-gray-100 dark:bg-gray-800 px-4 py-3 rounded-2xl rounded-bl-md mb-4">
-                  <ReactMarkdown className="prose prose-sm dark:prose-invert">
-                    {message.content}
-                  </ReactMarkdown>
+                  <div className="prose prose-sm dark:prose-invert">
+                    <ReactMarkdown>
+                      {message.content}
+                    </ReactMarkdown>
+                  </div>
                   
                   {message.searchResults && renderSearchResults(message.searchResults as any[])}
                 </div>
@@ -170,9 +174,11 @@ export default function MessageList({
           <div className="flex justify-start">
             <div className="max-w-4xl w-full">
               <div className="bg-gray-100 dark:bg-gray-800 px-4 py-3 rounded-2xl rounded-bl-md">
-                <ReactMarkdown className="prose prose-sm dark:prose-invert">
-                  {streamingContent}
-                </ReactMarkdown>
+                <div className="prose prose-sm dark:prose-invert">
+                  <ReactMarkdown>
+                    {streamingContent}
+                  </ReactMarkdown>
+                </div>
               </div>
             </div>
           </div>
